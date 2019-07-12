@@ -1,6 +1,6 @@
 # about:config
 
-Yes, I understand the risks.
+Yes, I accept the risk.
 
 ## FF 69+
 ```
@@ -17,4 +17,10 @@ widget.content.allow-gtk-dark-theme = true
 ```
 general.autoScroll = true
 general.smoothScroll = false
+```
+
+## Make FF Fast
+```
+layout.frame_rate = 144
+gfx.webrender.all = true
 ```
