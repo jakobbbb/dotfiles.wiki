@@ -8,5 +8,7 @@ This wiki is a collection of random pieces of useful documentation.
 
  - [firefox/about-config.md](firefox-about-config)
 
+ - [firefox/tst.md](firefox-tst)
+
  - [fonts/ligatures.md](fonts-ligatures)
 
