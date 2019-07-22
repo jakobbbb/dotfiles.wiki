@@ -17,6 +17,7 @@ widget.content.allow-gtk-dark-theme = true
 ```
 general.autoScroll = true
 general.smoothScroll = false
+browser.ctrlTab.recentlyUsedOrder = false
 browser.fullscreen.autohide = false
 toolkit.cosmeticAnimations.enabled = false
 ```
