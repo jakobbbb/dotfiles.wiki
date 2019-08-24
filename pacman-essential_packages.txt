@@ -42,6 +42,7 @@ xorg-xrandr
 ################################
 #
 ack
+aspell-de
 base-devel
 claws-mail
 claws-mail-themes
