@@ -12,3 +12,7 @@ This wiki is a collection of random pieces of useful documentation.
 
  - [fonts/ligatures.md](fonts-ligatures)
 
+ - [claws/clawsrc.md](claws-clawsrc)
+
+ - [pacman/essential_packages.txt](pacman-essential_packages.txt)
+
