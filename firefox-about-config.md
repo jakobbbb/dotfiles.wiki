@@ -2,6 +2,11 @@
 
 Yes, I accept the risk.
 
+## FF 75+
+```
+browser.urlbar.trimURLs = false
+```
+
 ## FF 69+
 ```
 toolkit.legacyUserProfileCustomizations.stylesheets = true
