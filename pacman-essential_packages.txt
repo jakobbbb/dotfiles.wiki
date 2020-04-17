@@ -54,9 +54,11 @@ firefox
 gnu-netcat
 gnupg
 htop
+mpv
 openssh
 pass
 playerctl
+qutebrowser
 scrot
 tar
 telegram-desktop
