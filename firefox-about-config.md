@@ -5,6 +5,7 @@ Yes, I accept the risk.
 ## FF 75+
 ```
 browser.urlbar.trimURLs = false
+browser.urlbar.update1 = false
 ```
 
 ## FF 69+
