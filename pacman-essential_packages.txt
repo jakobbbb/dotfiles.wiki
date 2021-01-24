@@ -45,7 +45,7 @@ grub
 gtk-engine-murrine
 htop
 hunspell-en_US
-i3
+i3-gaps
 imagemagick
 inetutils
 iproute2
