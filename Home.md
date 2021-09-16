@@ -18,3 +18,5 @@ This wiki is a collection of random pieces of useful documentation.
 
  - [README.md](README)
 
+ - [eduroamcat.md](eduroamcat)
+
