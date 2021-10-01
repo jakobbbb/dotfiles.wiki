@@ -10,7 +10,7 @@ the same color as `Fn`.  Press `Esc` to exit.
 ## Custom Macros
 
 | Layer   | Key   | Function   | Default    |
-|---------+-------+------------+------------|
+|---------|-------|------------|------------|
 | `Fn`    | `H`   | left arrow | `Fn+J`     |
 | `Fn`    | `J`   | down arrow | `Fn+K`     |
 | `Fn`    | `K`   | up arrow   | `Fn+I`     |
