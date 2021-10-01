@@ -20,3 +20,5 @@ This wiki is a collection of random pieces of useful documentation.
 
  - [eduroamcat.md](eduroamcat)
 
+ - [keyboard.md](keyboard)
+
