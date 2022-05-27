@@ -4,11 +4,19 @@ This wiki is a collection of random pieces of useful documentation.
 
 
 
- - [gitconfig.md](gitconfig)
+ - [gimp/gimpps.md](gimp-gimpps)
 
- - [mail.md](mail)
+ - [git/git-multiple-ssh.md](git-git-multiple-ssh)
 
- - [sysconfig.md](sysconfig)
+ - [git/gitconfig.md](git-gitconfig)
+
+ - [mail/mail.md](mail-mail)
+
+ - [sys/sysconfig.md](sys-sysconfig)
+
+ - [machines.md](machines)
+
+ - [README.md](README)
 
  - [eduroamcat.md](eduroamcat)
 
