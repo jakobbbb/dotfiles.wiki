@@ -1,0 +1,40 @@
+{
+  "__ConfigsMigration__userValeusSameToDefaultAreCleared": true,
+  "autoAttach": false,
+  "autoCollapseExpandSubtreeOnAttach": false,
+  "autoCollapseExpandSubtreeOnSelect": false,
+  "autoGroupNewTabsFromPinned": false,
+  "cachedExternalAddons": [
+    "tst-wheel_and_double@dontpokebadgers.com"
+  ],
+  "chunkedUserStyleRules0": "LyogU2hvdyB0aXRsZSBvZiB1bnJlYWQgdGFicyB3aXRoIHJlZCBhbmQgaXRhbGljIGZvbnQgKi8KLyoKLnRhYi51bnJlYWQgLmxhYmVsIHsKICBjb2xvcjogcmVkICFpbXBvcnRhbnQ7CiAgZm9udC1zdHlsZTogaXRhbGljICFpbXBvcnRhbnQ7Cn0KKi8KCi8qIEFkZCBwcml2YXRlIGJyb3dzaW5nIGluZGljYXRvciBwZXIgdGFiICovCi8qCi50YWIucHJpdmF0ZS1icm93c2luZyAubGFiZWw6YmVmb3JlIHsKICBjb250ZW50OiAi8J+VtiI7Cn0KKi8KCjpyb290IHsKICAtLXRhYi1oZWlnaHQ6IDI2cHggIWltcG9ydGFudDsKfQoudGFiIHsKICBoZWlnaHQ6IHZhcigtLXRhYi1oZWlnaHQpICFpbXBvcnRhbnQ7Cn0K",
+  "configsVersion": 27,
+  "notifiedFeaturesVersion": 9,
+  "optionsExpandedGroups": [
+    "group-importedConfigsFromLegacy",
+    "group-importedTreeStructureFromLegacy",
+    "group-allConfigs"
+  ],
+  "optionsExpandedSections": [
+    "section-appearance",
+    "section-advanced",
+    "section-debug",
+    "section-shortcuts",
+    "section-drag",
+    "section-treeBehavior",
+    "section-contextMenu",
+    "section-newTabWithOwner"
+  ],
+  "syncDevices": {
+    "device-1675433910990-17398": {
+      "id": "device-1675433910990-17398",
+      "name": "Firefox on Linux",
+      "icon": "device-desktop",
+      "timestamp": 1675435252071
+    }
+  },
+  "syncParentTabAndOpenerTab": false,
+  "userStyleRules": "",
+  "userStyleRulesFieldHeight": "133.3333282470703px",
+  "warnOnCloseTabs": false
+}
