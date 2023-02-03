@@ -3,7 +3,7 @@
 Yes, I accept the risk.
 
 Note:  I didn't use Firefox from like version 80-109, so some of these
-options are gone.
+options have since disappeared.
 
 ```
 browser.ctrlTab.recentlyUsedOrder = false
