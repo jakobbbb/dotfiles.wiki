@@ -2,34 +2,18 @@
 
 Yes, I accept the risk.
 
-## FF 75+
-```
-browser.urlbar.trimURLs = false
-browser.urlbar.update1 = false
-```
-
-## FF 69+
-```
-toolkit.legacyUserProfileCustomizations.stylesheets = true
-```
-
-## FF 68+
+Note:  I didn't use Firefox from like version 80-109, so some of these
+options are gone.
 
 ```
-widget.content.allow-gtk-dark-theme = true
-```
-
-## All FF
-```
-general.autoScroll = true
-general.smoothScroll = false
 browser.ctrlTab.recentlyUsedOrder = false
 browser.fullscreen.autohide = false
-toolkit.cosmeticAnimations.enabled = false
-```
-
-## Make FF Fast
-```
-layout.frame_rate = 144
+browser.urlbar.trimURLs = false
+browser.urlbar.update1 = false
+general.autoScroll = true
+general.smoothScroll = false
 gfx.webrender.all = true
+toolkit.cosmeticAnimations.enabled = false
+toolkit.legacyUserProfileCustomizations.stylesheets = true
+widget.content.allow-gtk-dark-theme = true
 ```
