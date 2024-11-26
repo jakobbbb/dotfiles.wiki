@@ -7,34 +7,82 @@
   "cachedExternalAddons": [
     "tst-wheel_and_double@dontpokebadgers.com"
   ],
-  "chunkedUserStyleRules0": "LyogU2hvdyB0aXRsZSBvZiB1bnJlYWQgdGFicyB3aXRoIHJlZCBhbmQgaXRhbGljIGZvbnQgKi8KLyoKLnRhYi51bnJlYWQgLmxhYmVsIHsKICBjb2xvcjogcmVkICFpbXBvcnRhbnQ7CiAgZm9udC1zdHlsZTogaXRhbGljICFpbXBvcnRhbnQ7Cn0KKi8KCi8qIEFkZCBwcml2YXRlIGJyb3dzaW5nIGluZGljYXRvciBwZXIgdGFiICovCi8qCi50YWIucHJpdmF0ZS1icm93c2luZyAubGFiZWw6YmVmb3JlIHsKICBjb250ZW50OiAi8J+VtiI7Cn0KKi8KCjpyb290IHsKICAtLXRhYi1oZWlnaHQ6IDI2cHggIWltcG9ydGFudDsKfQoudGFiIHsKICBoZWlnaHQ6IHZhcigtLXRhYi1oZWlnaHQpICFpbXBvcnRhbnQ7Cn0K",
-  "configsVersion": 27,
+  "chunkedUserStyleRules0": "LyogU2hvdyB0aXRsZSBvZiB1bnJlYWQgdGFicyB3aXRoIHJlZCBhbmQgaXRhbGljIGZvbnQgKi8KLyoKLnRhYi51bnJlYWQgLmxhYmVsIHsKICBjb2xvcjogcmVkICFpbXBvcnRhbnQ7CiAgZm9udC1zdHlsZTogaXRhbGljICFpbXBvcnRhbnQ7Cn0KKi8KCi8qIEFkZCBwcml2YXRlIGJyb3dzaW5nIGluZGljYXRvciBwZXIgdGFiICovCi8qCi50YWIucHJpdmF0ZS1icm93c2luZyAubGFiZWw6YmVmb3JlIHsKICBjb250ZW50OiAi8J+VtiI7Cn0KKi8KCjpyb290IHsKICAtLXRhYi1oZWlnaHQ6IDIwcHggIWltcG9ydGFudDsKfQoudGFiIHsKICBoZWlnaHQ6IHZhcigtLXRhYi1oZWlnaHQpICFpbXBvcnRhbnQ7Cn0K",
+  "colorScheme": "photon",
+  "configsVersion": 31,
   "notifiedFeaturesVersion": 9,
   "optionsExpandedGroups": [
     "group-importedConfigsFromLegacy",
-    "group-importedTreeStructureFromLegacy",
-    "group-allConfigs"
+    "group-importedTreeStructureFromLegacy"
   ],
   "optionsExpandedSections": [
     "section-appearance",
     "section-advanced",
-    "section-debug",
     "section-shortcuts",
     "section-drag",
     "section-treeBehavior",
     "section-contextMenu",
-    "section-newTabWithOwner"
+    "section-newTabWithOwner",
+    "section-debug"
   ],
+  "sidebarWidthInWindow": {
+    "1": 196,
+    "3": 196,
+    "46": 196,
+    "76": 196,
+    "87": 196,
+    "106": 196,
+    "218": 196,
+    "308": 196,
+    "332": 196,
+    "494": 196,
+    "971": 196,
+    "984": 196,
+    "1088": 196,
+    "1243": 196,
+    "1397": 196,
+    "1410": 196,
+    "1831": 196,
+    "2044": 196,
+    "2343": 196,
+    "2939": 196,
+    "3209": 196,
+    "4106": 196,
+    "4472": 196,
+    "4518": 196,
+    "4566": 196,
+    "4659": 196,
+    "4812": 196,
+    "5017": 196,
+    "5298": 196,
+    "5606": 196,
+    "5986": 196,
+    "6068": 196,
+    "6356": 196,
+    "6668": 196,
+    "7138": 196,
+    "7364": 196,
+    "7710": 196,
+    "7732": 196,
+    "7860": 196,
+    "9076": 196,
+    "9258": 196,
+    "9271": 196,
+    "9689": 196,
+    "10585": 196,
+    "14436": 196,
+    "14895": 196
+  },
   "syncDevices": {
     "device-1675433910990-17398": {
       "id": "device-1675433910990-17398",
       "name": "Firefox on Linux",
       "icon": "device-desktop",
-      "timestamp": 1675435252071
+      "timestamp": 1732517051410
     }
   },
   "syncParentTabAndOpenerTab": false,
   "userStyleRules": "",
-  "userStyleRulesFieldHeight": "133.3333282470703px",
+  "userStyleRulesFieldHeight": "133px",
   "warnOnCloseTabs": false
 }
