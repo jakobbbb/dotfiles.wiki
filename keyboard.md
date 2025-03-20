@@ -17,7 +17,7 @@ the same color as `Fn`.  Press `Esc` to exit.
 | `Fn`    | `Z`   | prev track | `Fn+Win+G` |
 | `Fn`    | `X`   | play/pause | `Fn+Win+D` |
 | `Fn`    | `C`   | next track | `Fn+Win+F` |
-| `Fn`    | `Space`   | backspace | `Backspace` |
+| `Fn`    | `Space`   | return | `Return` |
 
 In short, `Fn` omitted:
 * `H`, `J`
@@ -26,7 +26,7 @@ In short, `Fn` omitted:
 * `Z`, `Win+G`
 * `X`, `Win+D`
 * `C`, `Win+F`
-* `Space`, `Backspace`
+* `Space`, `Return`
 
 (Note that `Fn+L` for right arrow is default.)
 
@@ -54,3 +54,11 @@ Activation:
 To make `Tab` light up correctly:
 `Fn+Alt+T` until in solid light mode,
 then `Fn+Alt+Space`, then `0` for correct color.
+
+## For other keyboards
+
+For other keyboards, such as on my laptop, I've recreated the same
+macros using `xmodmap`, see
+[here](https://github.com/jakobbbb/dotfiles/tree/main/.config/xmodmap).
+Since to at least get the HJKL arrow keys on Windows, I use
+an [AHK script](https://github.com/jakobbbb/dotfiles/blob/main/misc/hjkl.ahk).
