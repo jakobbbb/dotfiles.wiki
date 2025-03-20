@@ -17,6 +17,7 @@ the same color as `Fn`.  Press `Esc` to exit.
 | `Fn`    | `Z`   | prev track | `Fn+Win+G` |
 | `Fn`    | `X`   | play/pause | `Fn+Win+D` |
 | `Fn`    | `C`   | next track | `Fn+Win+F` |
+| `Fn`    | `Space`   | backspace | `Backspace` |
 
 In short, `Fn` omitted:
 * `H`, `J`
@@ -25,6 +26,7 @@ In short, `Fn` omitted:
 * `Z`, `Win+G`
 * `X`, `Win+D`
 * `C`, `Win+F`
+* `Space`, `Backspace`
 
 (Note that `Fn+L` for right arrow is default.)
 
