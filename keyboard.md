@@ -60,5 +60,5 @@ then `Fn+Alt+Space`, then `0` for correct color.
 For other keyboards, such as on my laptop, I've recreated the same
 macros using `xmodmap`, see
 [here](https://github.com/jakobbbb/dotfiles/tree/main/.config/xmodmap).
-Since to at least get the HJKL arrow keys on Windows, I use
+To do the same on Windows, I use
 an [AHK script](https://github.com/jakobbbb/dotfiles/blob/main/misc/hjkl.ahk).
