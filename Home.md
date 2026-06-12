@@ -8,6 +8,8 @@ This wiki is a collection of random pieces of useful documentation.
 
  - [eduroamcat.md](eduroamcat)
 
+ - [firefox/tst.md](firefox-tst)
+
  - [firefox/about-config.md](firefox-about-config)
 
  - [firefox/configs-treestyletab@piro.sakura.ne.jp.json](firefox-configs-treestyletab@piro.sakura.ne.jp.json)
