@@ -16,4 +16,6 @@ gfx.webrender.all = true
 toolkit.cosmeticAnimations.enabled = false
 toolkit.legacyUserProfileCustomizations.stylesheets = true
 widget.content.allow-gtk-dark-theme = true
+sidebar.revamp = false
+browser.nova.enabled = false
 ```
